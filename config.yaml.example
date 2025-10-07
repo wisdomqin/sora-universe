@@ -1,0 +1,28 @@
+openai:
+  apiKey: "your-openai-api-key-here"
+  baseURL: "https://api.whatai.cc"
+
+deepseek:
+  apiKey: "your-deepseek-api-key-here"
+  baseURL: "https://ark.cn-beijing.volces.com/api/v3"
+  model: "deepseek-v3-1-terminus"
+
+server:
+  port: 3001
+  mongoUri: "mongodb://localhost:27017/sora-universe"
+
+redis:
+  host: "localhost"
+  port: 6379
+
+sora:
+  model: "sora_video2"
+  aspectRatio: "1:1"
+  duration: "10"
+  hd: false
+  promptTemplate: "Generate a 3D game object: {prompt}. The object should be centered in frame with a plain white background. Keep the camera static and the object should remain still without rotation. Show natural idle animation if appropriate for the object type."
+
+game:
+  animalMoveInterval: 2000  # 动物移动间隔（毫秒）
+  animalMoveSpeed: 1        # 每次移动的格子数
+  battleCheckInterval: 2000 # 战斗检测间隔（毫秒）
