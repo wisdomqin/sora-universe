@@ -2,6 +2,8 @@
 
 A collaborative web game where users can create game objects using OpenAI's Sora2 video model and place them on an infinite grid canvas.
 
+English | [简体中文](./README_CN.md)
+
 ## Features
 
 - 🎮 **Infinite Grid Canvas**: Drag and navigate an unlimited game world
